@@ -1,0 +1,16 @@
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\bin\Debug\Cars.exe.config
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\bin\Debug\Cars.exe
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\bin\Debug\Cars.pdb
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.exe
+C:\Users\User\Desktop\11klas-R\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\bin\Debug\Cars.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\bin\Debug\Cars.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\bin\Debug\Cars.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Cars\obj\Debug\Cars.pdb
