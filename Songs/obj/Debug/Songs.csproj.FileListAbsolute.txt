@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\bin\Debug\Songs.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\bin\Debug\Songs.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\bin\Debug\Songs.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\obj\Debug\Songs.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\obj\Debug\Songs.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\obj\Debug\Songs.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\obj\Debug\Songs.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Songs\obj\Debug\Songs.pdb
