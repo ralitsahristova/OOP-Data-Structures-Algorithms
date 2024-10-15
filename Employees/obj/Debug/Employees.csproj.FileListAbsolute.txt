@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\bin\Debug\Employees.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\bin\Debug\Employees.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\bin\Debug\Employees.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\obj\Debug\Employees.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\obj\Debug\Employees.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\obj\Debug\Employees.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\obj\Debug\Employees.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Employees\obj\Debug\Employees.pdb
