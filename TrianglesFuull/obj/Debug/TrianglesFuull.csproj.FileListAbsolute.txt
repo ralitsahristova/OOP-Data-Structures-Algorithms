@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\bin\Debug\TrianglesFuull.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\bin\Debug\TrianglesFuull.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\bin\Debug\TrianglesFuull.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\obj\Debug\TrianglesFuull.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\obj\Debug\TrianglesFuull.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\obj\Debug\TrianglesFuull.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\obj\Debug\TrianglesFuull.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\TrianglesFuull\obj\Debug\TrianglesFuull.pdb
