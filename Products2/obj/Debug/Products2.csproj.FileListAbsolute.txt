@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\bin\Debug\Products2.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\bin\Debug\Products2.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\bin\Debug\Products2.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\obj\Debug\Products2.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\obj\Debug\Products2.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\obj\Debug\Products2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\obj\Debug\Products2.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products2\obj\Debug\Products2.pdb
