@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\bin\Debug\Concerts.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\bin\Debug\Concerts.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\bin\Debug\Concerts.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\obj\Debug\Concerts.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\obj\Debug\Concerts.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\obj\Debug\Concerts.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\obj\Debug\Concerts.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Concerts\obj\Debug\Concerts.pdb
