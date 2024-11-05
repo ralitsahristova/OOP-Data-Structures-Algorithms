@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "VariableVisibility/1.0.0": {
+        "runtime": {
+          "VariableVisibility.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VariableVisibility/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

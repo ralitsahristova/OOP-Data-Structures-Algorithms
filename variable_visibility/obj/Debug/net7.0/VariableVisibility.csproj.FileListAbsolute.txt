@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\bin\Debug\net7.0\VariableVisibility.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\bin\Debug\net7.0\VariableVisibility.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\bin\Debug\net7.0\VariableVisibility.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\bin\Debug\net7.0\VariableVisibility.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\bin\Debug\net7.0\VariableVisibility.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\refint\VariableVisibility.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\VariableVisibility.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\variable_visibility\obj\Debug\net7.0\ref\VariableVisibility.dll
