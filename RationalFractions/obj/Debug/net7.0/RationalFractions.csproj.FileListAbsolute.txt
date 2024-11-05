@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\bin\Debug\net7.0\RationalFractions.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\bin\Debug\net7.0\RationalFractions.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\bin\Debug\net7.0\RationalFractions.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\bin\Debug\net7.0\RationalFractions.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\bin\Debug\net7.0\RationalFractions.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\refint\RationalFractions.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\RationalFractions.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\RationalFractions\obj\Debug\net7.0\ref\RationalFractions.dll
