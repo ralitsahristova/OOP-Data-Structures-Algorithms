@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\bin\Debug\net7.0\BankAccounts.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\bin\Debug\net7.0\BankAccounts.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\bin\Debug\net7.0\BankAccounts.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\bin\Debug\net7.0\BankAccounts.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\bin\Debug\net7.0\BankAccounts.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\refint\BankAccounts.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\BankAccounts.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BankAccounts\obj\Debug\net7.0\ref\BankAccounts.dll

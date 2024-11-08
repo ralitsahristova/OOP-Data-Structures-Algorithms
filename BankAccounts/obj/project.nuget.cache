@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "iYVcRdt8eDoyWk0cucoiRSu9i+SbDanZsp6tM+Hp4FYRbr7tuQJBxvf6v5k11az68nYQTKEl1niqmco/rryCQA==",
+  "success": true,
+  "projectFilePath": "D:\\School programirane\\ConsoleProject\\BankAccounts\\BankAccounts.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.15\\microsoft.windowsdesktop.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.15\\microsoft.netcore.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.15\\microsoft.aspnetcore.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.15\\microsoft.netcore.app.host.win-x64.7.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
