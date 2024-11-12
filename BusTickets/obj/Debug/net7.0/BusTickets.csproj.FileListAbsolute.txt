@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\bin\Debug\net7.0\BusTickets.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\bin\Debug\net7.0\BusTickets.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\bin\Debug\net7.0\BusTickets.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\bin\Debug\net7.0\BusTickets.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\bin\Debug\net7.0\BusTickets.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\refint\BusTickets.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\BusTickets.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\BusTickets\obj\Debug\net7.0\ref\BusTickets.dll
