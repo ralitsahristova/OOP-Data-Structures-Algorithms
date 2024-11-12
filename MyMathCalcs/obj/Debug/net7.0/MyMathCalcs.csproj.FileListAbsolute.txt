@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\bin\Debug\net7.0\MyMathCalcs.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\bin\Debug\net7.0\MyMathCalcs.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\bin\Debug\net7.0\MyMathCalcs.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\bin\Debug\net7.0\MyMathCalcs.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\bin\Debug\net7.0\MyMathCalcs.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\refint\MyMathCalcs.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\MyMathCalcs.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\MyMathCalcs\obj\Debug\net7.0\ref\MyMathCalcs.dll
