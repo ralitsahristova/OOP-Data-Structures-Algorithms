@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "eqeYFVFQPQNEXMrPHxZwQv7JodGELg6z1YugY6ZH9/n/F5ECCHaWSFCiaTCbuY/Awg2esrD5PFWDHoSAKKAA+Q==",
+  "success": true,
+  "projectFilePath": "D:\\School programirane\\ConsoleProject\\static_members_class\\static_members_class.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.15\\microsoft.windowsdesktop.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.15\\microsoft.netcore.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.15\\microsoft.aspnetcore.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.15\\microsoft.netcore.app.host.win-x64.7.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
