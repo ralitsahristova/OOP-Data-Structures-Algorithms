@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\bin\Debug\net7.0\FlightTickets.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\bin\Debug\net7.0\FlightTickets.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\bin\Debug\net7.0\FlightTickets.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\bin\Debug\net7.0\FlightTickets.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\bin\Debug\net7.0\FlightTickets.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\refint\FlightTickets.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\FlightTickets.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\FlightTickets\obj\Debug\net7.0\ref\FlightTickets.dll
