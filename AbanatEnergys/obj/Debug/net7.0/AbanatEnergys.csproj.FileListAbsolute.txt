@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\bin\Debug\net7.0\AbanatEnergys.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\bin\Debug\net7.0\AbanatEnergys.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\bin\Debug\net7.0\AbanatEnergys.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\bin\Debug\net7.0\AbanatEnergys.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\bin\Debug\net7.0\AbanatEnergys.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\refint\AbanatEnergys.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\AbanatEnergys.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\AbanatEnergys\obj\Debug\net7.0\ref\AbanatEnergys.dll
