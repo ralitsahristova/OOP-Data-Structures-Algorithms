@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\bin\Debug\net7.0\Products_static.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\bin\Debug\net7.0\Products_static.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\bin\Debug\net7.0\Products_static.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\bin\Debug\net7.0\Products_static.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\bin\Debug\net7.0\Products_static.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\refint\Products_static.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\Products_static.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Products_static\obj\Debug\net7.0\ref\Products_static.dll
