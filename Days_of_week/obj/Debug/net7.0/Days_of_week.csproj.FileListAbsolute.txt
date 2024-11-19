@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\bin\Debug\net7.0\Days_of_week.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\bin\Debug\net7.0\Days_of_week.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\bin\Debug\net7.0\Days_of_week.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\bin\Debug\net7.0\Days_of_week.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\bin\Debug\net7.0\Days_of_week.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\refint\Days_of_week.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\Days_of_week.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Days_of_week\obj\Debug\net7.0\ref\Days_of_week.dll

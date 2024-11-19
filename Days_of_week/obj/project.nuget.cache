@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "PnlwBWCJ/bg9wDCSCNYd3MWIDaHNepl06pp55xPsAqovAFvVV+o+Ghwf/nzaLnyqyKQXp8uzyid2VdzFU0uOxQ==",
+  "success": true,
+  "projectFilePath": "D:\\School programirane\\ConsoleProject\\Days_of_week\\enum.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.15\\microsoft.windowsdesktop.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.15\\microsoft.netcore.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.15\\microsoft.aspnetcore.app.ref.7.0.15.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.15\\microsoft.netcore.app.host.win-x64.7.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
