@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\bin\Debug\net7.0\enum_cat.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\bin\Debug\net7.0\enum_cat.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\bin\Debug\net7.0\enum_cat.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\bin\Debug\net7.0\enum_cat.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\bin\Debug\net7.0\enum_cat.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\refint\enum_cat.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\enum_cat.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\enum_cat\obj\Debug\net7.0\ref\enum_cat.dll
