@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\bin\Debug\net7.0\PersonReadsBook.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\bin\Debug\net7.0\PersonReadsBook.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\bin\Debug\net7.0\PersonReadsBook.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\bin\Debug\net7.0\PersonReadsBook.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\bin\Debug\net7.0\PersonReadsBook.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\refint\PersonReadsBook.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\PersonReadsBook.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PersonReadsBook\obj\Debug\net7.0\ref\PersonReadsBook.dll
