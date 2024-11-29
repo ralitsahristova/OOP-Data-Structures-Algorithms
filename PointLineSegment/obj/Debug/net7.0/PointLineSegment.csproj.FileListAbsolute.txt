@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\bin\Debug\net7.0\PointLineSegment.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\bin\Debug\net7.0\PointLineSegment.deps.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\bin\Debug\net7.0\PointLineSegment.runtimeconfig.json
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\bin\Debug\net7.0\PointLineSegment.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\bin\Debug\net7.0\PointLineSegment.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.AssemblyInfo.cs
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\refint\PointLineSegment.dll
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\PointLineSegment.genruntimeconfig.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\PointLineSegment\obj\Debug\net7.0\ref\PointLineSegment.dll
