@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\bin\Debug\Point_LineSegment.exe.config
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\bin\Debug\Point_LineSegment.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\bin\Debug\Point_LineSegment.pdb
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\obj\Debug\Point_LineSegment.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\obj\Debug\Point_LineSegment.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\obj\Debug\Point_LineSegment.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\obj\Debug\Point_LineSegment.exe
+C:\Users\User\Desktop\08.10.24\ConsoleProject\Point_LineSegment\obj\Debug\Point_LineSegment.pdb
